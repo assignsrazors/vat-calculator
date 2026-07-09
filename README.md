@@ -1,4 +1,9 @@
 This is a simple VAT Calculator ReactJS application
-\nAnd this is a new line!
-\nYet another line!
-\n And another line to test
+
+And this is a new line!
+
+Yet another line!
+
+And another line to test
+
+new changes in Branch-B!
