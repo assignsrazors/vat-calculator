@@ -1,2 +1,3 @@
 This is a simple VAT Calculator ReactJS application
-And this is a new line!
+\nAnd this is a new line!
+\nYet another line!
